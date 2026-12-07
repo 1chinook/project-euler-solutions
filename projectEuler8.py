@@ -15,8 +15,6 @@ max_carpim = 1
 
 kume = [int(i) for i in numbers.replace("\n", "")]
 
-lenght = len(numbers)
-
 for i in range(len(kume) - 13 + 1):
     pencere = kume[i: i + 13]
     carpim = math.prod(pencere)
