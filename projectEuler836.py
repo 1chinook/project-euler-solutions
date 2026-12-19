@@ -1,3 +1,2 @@
-from art import tprint
-
-tprint("APRIL FOOL",font="3d_diagonal")
+if __name__ == "__main__":
+    print("APRIL FOOL")
